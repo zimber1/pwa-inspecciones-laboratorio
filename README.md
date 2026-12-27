@@ -736,3 +736,11 @@ git rev-parse HEAD
 ```
 
 Entregar ese SHA junto con el enlace del repositorio o pull request y la sección correspondiente de `evidence/individual.md`.
+## Participación de Claudia Espíndola López — DevOps y QA
+
+Colaboración en actividades de calidad y flujo de entrega del proyecto, con énfasis en:
+
+- Revisión de pruebas automatizadas y criterios de aceptación.
+- Validación de cambios mediante TypeScript, pruebas y procesos de verificación.
+- Seguimiento de incidencias y documentación de resultados.
+- Apoyo a la integración continua y al control de cambios mediante Git y GitHub.
